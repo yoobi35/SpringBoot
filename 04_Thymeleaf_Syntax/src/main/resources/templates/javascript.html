@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+
+  <!--/* 자바스크립트에서 자바 변수 처리를 위한 텍스트 렌더링 표현식(Javascript Inline Expression) : [[${}]] */-->
+  <!--/* th:inline="javascript" : Javascript Inline Expression 문법의 완전한 사용 (예: 문자열 자동 처리)  */-->
+  <script th:inline="javascript">
+    const msg = [[${msg}]];
+    if(msg !== '')
+    	alert(msg);
+  </script>
+  
+  <script th:inline="javascript">
+    const result = /*[[${result}]]*/ null;
+    	alert(result);
+  </script>
+  
+</body>
+</html>
